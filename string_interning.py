@@ -1,0 +1,10 @@
+str1="Lohith"
+str2="peter"
+str3="Lohith"
+str4="amar"
+str5="lohith"
+print(id(str1))
+print(id(str3))
+print(id(str5))
+print(id(str2))
+print(id(str4))
